@@ -3,12 +3,13 @@
   "package": "pytoshop",
   "version": "1.0.0",
   "title": "مكتبة pytoshop للغة APL",
-  "description": "مكتبة pytoshop للغة APL. كلمات عربية للغة APL تلف حزمة pytoshop.",
+  "description": "مكتبة pytoshop للغة APL. كلمات عربية للغة APL تلف حزمة pytoshop. six (~10 KB) is ours, not upstream's: the distribution's own metadata does not declare it and the import names it.",
   "entry": "pytoshop_funcs.py",
   "license": "PSF-2.0",
   "python": ">=3.9",
   "requires": [
-    "pytoshop"
+    "pytoshop",
+    "six"
   ],
   "libraries": [],
   "keywords": [
